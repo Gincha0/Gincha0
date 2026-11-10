@@ -1,6 +1,6 @@
 # Gints Golubs
 
-Technical Coordinator / Developer at [EdgeOptic](https://edgeoptic.com), an optical networking
+Developer & Technical Content Specialist at [EdgeOptic](https://edgeoptic.com), an optical networking
 hardware company · Riga, Latvia
 
 I work across web development, AI integration in the company's processes, and technical support

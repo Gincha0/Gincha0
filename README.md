@@ -3,9 +3,9 @@
 Developer & Technical Content Specialist at [EdgeOptic](https://edgeoptic.com), an optical networking
 hardware company · Riga, Latvia
 
-I work across web development, AI integration in the company's processes, and technical support
-for optical transceivers down to EEPROM data and DDM readings. Most of that work lives in private
-company repositories. The project below is public.
+I develop and maintain the company's website and connect AI tools to its data and systems. Until
+November 2026 I also handled technical support for optical transceivers, down to EEPROM data and
+DDM readings. Most of this work lives in private company repositories. The project below is public.
 
 ## local-llm-bench
 
@@ -27,9 +27,9 @@ that produced it.
 
 ## Work at EdgeOptic (since 2023)
 
-- Skill set behind the company's Slack AI agent: employees create configurable products and
-  solution pages and manage internal linking through it, and every change is previewed and
-  approved before it is written
+- Agent skills for the company's Slack AI agent, written for the website features I built:
+  employees create configurable products and solution pages and manage internal linking through
+  them, and every change is previewed and approved before it is written
 - Internal-linking system for the 6,000-product catalogue: similar-product groups, upsells and
   two-way links between products and the articles that mention them, run through the same agent
 - WDM multiplexer configurator for 43 product families, with live front-panel previews
@@ -55,7 +55,8 @@ that produced it.
 ## Currently
 
 - Learning Python in depth
-- IT/Programming associate degree at Alberta College, Riga (expected 2027)
+- Neural-network fundamentals (free lecture series)
+- IT/Programming associate degree at Alberta College, Riga (in progress)
 
 ## Contact
 

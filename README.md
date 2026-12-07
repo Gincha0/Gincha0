@@ -5,7 +5,7 @@ hardware company · Riga, Latvia
 
 I develop and maintain the company's website and connect AI tools to its data and systems. Until
 November 2026 I also handled technical support for optical transceivers, down to EEPROM data and
-DDM readings. Most of this work lives in private company repositories. The project below is public.
+DDM readings. Most of this work lives in private company repositories. The projects below are public.
 
 ## local-llm-bench
 
@@ -24,6 +24,14 @@ that produced it.
 - On two ARM cores the bandwidth rule breaks and Q8 is faster than Q4.
 - On the 4 GB VM, `llama-server`'s default prompt cache grew until the kernel killed the server
   for lack of memory, while Ollama reported 1.7 GiB in use.
+
+## claude-workbench
+
+**[Gincha0/claude-workbench](https://github.com/Gincha0/claude-workbench)** · Claude Code plugins, agent skills, MCP
+
+A plugin marketplace that packages my daily AI-assisted workflow for claude.ai and Claude Code. Planning and tool checks
+happen in chat. An approved handoff goes to Claude Code, which builds test-first with one subagent per task, and I review
+every change before it is pushed. Third-party plugins are pinned to reviewed commits.
 
 ## Work at EdgeOptic (since 2023)
 

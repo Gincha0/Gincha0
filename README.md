@@ -62,6 +62,7 @@ every change before it is pushed. Third-party plugins are pinned to reviewed com
 
 ## Currently
 
+- Designing a desktop app for working with cloud and local LLMs by voice or text
 - Learning Python in depth
 - Neural-network fundamentals (free lecture series)
 - IT/Programming associate degree at Alberta College, Riga (in progress)
